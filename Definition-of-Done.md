@@ -3,7 +3,7 @@
 ## Design
 - [ ] Component is designed using best practices:
   - [ ] Relies on **TEDI variables** _(spacing, padding, colors, sizes etc)_ and styles _(shadows, typography)_
-    - [ ] Semantic variables - _new semantic variables are created using base-variables_
+    - [ ] Create semantic variables if needed
   - [ ] **Different variants** are created according to the needs
   - [ ] Has **dark theme**
   - [ ] Has **passed WCAG AA** test in Figma
