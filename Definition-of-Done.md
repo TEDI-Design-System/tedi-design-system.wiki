@@ -83,6 +83,7 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
    - iPad
 7. The component is tested on different screen sizes
 8. WCAG guidelines for the component are documented in ZeroHeight
+9.[Statuses page in Zeroheight is updated](https://tedi.tehik.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 
 # Community Components
