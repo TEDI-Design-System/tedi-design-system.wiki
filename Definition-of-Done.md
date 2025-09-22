@@ -67,6 +67,7 @@ Figma: https://www.figma.com/design/jWiRIXhHRxwVdMSimKX2FF/TEDI-Design-System-(d
 - [ ] **Semantic commit format** is used (for `semantic-release`)
 - [ ] External libraries **comply with [validated open source licenses](https://github.com/TEHIK-EE/tedi-design-system/wiki/Definition-of-Done#validated-open-source-component-licences)**
 - [ ] Component is versioned correctly and ready for release if required
+- [ ] Update [statuses page in Zeroheight](https://tedi.tehik.ee/1ee8444b7/p/300e17-komponentide-staatused)
 
 
 ## Testing
